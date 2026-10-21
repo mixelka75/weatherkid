@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WeatherKid</string>
+    <string name="widget_name">Что надеть сегодня</string>
+    <string name="widget_description">Погода и комплект на сегодня — без запуска приложения</string>
+</resources>
