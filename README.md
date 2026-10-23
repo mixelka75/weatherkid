@@ -17,6 +17,8 @@
 
 <p align="center"><img src="docs/banner.jpg" alt="Экраны WeatherKid"></p>
 
+<p align="center"><a href="https://mixelka75.github.io/weatherkid-landing/"><b>Сайт проекта</b></a> — интерактивный подбор комплекта по погоде и APK для скачивания (<a href="https://github.com/mixelka75/weatherkid-landing">исходники</a>)</p>
+
 Курсовая работа: проектирование нативного Android-приложения на Kotlin, Jetpack Compose и Material 3. Стек: MVVM + UDF, Hilt, Room, DataStore, WorkManager, Glance, Retrofit + kotlinx.serialization, Coil.
 
 ## Экраны
